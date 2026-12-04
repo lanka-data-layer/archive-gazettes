@@ -1,38 +1,52 @@
 {
-  "assets": [
-    {
-      "bytes": 98560000,
-      "name": "gazettes-2026-11.tar",
-      "sha256": "3265cc0c27675ff1d79ef6fff6ed1a4f65c6727639aa632532d5ecf627255951"
-    },
-    {
-      "bytes": 127836,
-      "name": "text-2026-11.tar.gz",
-      "sha256": "370301cd44667752713cae4e43af92350990d12c63c529c3e00020754a9fa25e"
-    },
-    {
-      "bytes": 53523,
-      "name": "manifest-2026-11.jsonl",
-      "sha256": "af64584447f5feb1a975811d978673f77f945a3bf5a99ecfe8ea67fabbbeaa74"
-    }
-  ],
-  "complete": true,
-  "documents": 50,
+  "documents": 99,
   "files": {
     "corrupt": 0,
+    "mirrored": 248,
     "missing": 0,
-    "ok": 128,
+    "ok": 248,
     "pending": 0
   },
   "first_issued": "2026-11-02",
   "languages": {
-    "en": 45,
-    "si": 46,
-    "ta": 37
+    "en": 84,
+    "si": 86,
+    "ta": 78
   },
-  "last_issued": "2026-11-16",
-  "manifest_sha256": "af64584447f5feb1a975811d978673f77f945a3bf5a99ecfe8ea67fabbbeaa74",
-  "mirrored_at": "2026-11-24T12:14:04Z",
-  "pdf_bytes": 98460504,
-  "tag": "2026-11"
+  "last_issued": "2026-11-30",
+  "manifest": {
+    "asset": "manifest-2026-11.jsonl",
+    "bytes": 141044,
+    "release": "text-2026-11",
+    "sha256": "9a1ac2f95eeb00d28e776c4b978a2ae8753347f61baf58db8b5fa53d45dd7709",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2026-11/manifest-2026-11.jsonl"
+  },
+  "mirrored_at": "2026-12-04T10:24:56Z",
+  "month": "2026-11",
+  "pdf_bytes": 146787513,
+  "releases": [
+    {
+      "assets": 84,
+      "bytes": 87011763,
+      "tag": "gazettes-2026-11-en"
+    },
+    {
+      "assets": 86,
+      "bytes": 29417953,
+      "tag": "gazettes-2026-11-si"
+    },
+    {
+      "assets": 78,
+      "bytes": 30357797,
+      "tag": "gazettes-2026-11-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2026-11.tar.gz",
+    "bytes": 486577,
+    "files": 248,
+    "release": "text-2026-11",
+    "sha256": "895f746d666259d1cb13a89d8f7e4ea5caea09460b6a0f76c3e4aa459bbd89ed",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2026-11/text-2026-11.tar.gz"
+  }
 }
