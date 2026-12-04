@@ -1,0 +1,52 @@
+{
+  "documents": 86,
+  "files": {
+    "corrupt": 0,
+    "mirrored": 158,
+    "missing": 0,
+    "ok": 158,
+    "pending": 0
+  },
+  "first_issued": "2010-04-01",
+  "languages": {
+    "en": 55,
+    "si": 51,
+    "ta": 52
+  },
+  "last_issued": "2010-04-30",
+  "manifest": {
+    "asset": "manifest-2010-04.jsonl",
+    "bytes": 86773,
+    "release": "text-2010-04",
+    "sha256": "430a954a9c8f544055aaef2284d5c82a8b35b3af97cc4420b2fc73d36f45e538",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2010-04/manifest-2010-04.jsonl"
+  },
+  "mirrored_at": "2026-12-04T11:06:04Z",
+  "month": "2010-04",
+  "pdf_bytes": 14172991,
+  "releases": [
+    {
+      "assets": 55,
+      "bytes": 6042618,
+      "tag": "gazettes-2010-04-en"
+    },
+    {
+      "assets": 51,
+      "bytes": 3753226,
+      "tag": "gazettes-2010-04-si"
+    },
+    {
+      "assets": 52,
+      "bytes": 4377147,
+      "tag": "gazettes-2010-04-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2010-04.tar.gz",
+    "bytes": 455162,
+    "files": 158,
+    "release": "text-2010-04",
+    "sha256": "1cdc86dd759265ddebc6c86a919bc3b6c9cc53adc5341712d8076565c789761f",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2010-04/text-2010-04.tar.gz"
+  }
+}
