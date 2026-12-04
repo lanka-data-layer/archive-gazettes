@@ -1,0 +1,52 @@
+{
+  "documents": 258,
+  "files": {
+    "corrupt": 0,
+    "mirrored": 702,
+    "missing": 0,
+    "ok": 702,
+    "pending": 0
+  },
+  "first_issued": "2016-08-01",
+  "languages": {
+    "en": 225,
+    "si": 255,
+    "ta": 222
+  },
+  "last_issued": "2016-08-31",
+  "manifest": {
+    "asset": "manifest-2016-08.jsonl",
+    "bytes": 385979,
+    "release": "text-2016-08",
+    "sha256": "89a5a5da76b78819dcab855ebb0825c5b18c2f18017202a55c57bcd22661891e",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2016-08/manifest-2016-08.jsonl"
+  },
+  "mirrored_at": "2026-12-04T23:05:03Z",
+  "month": "2016-08",
+  "pdf_bytes": 111757906,
+  "releases": [
+    {
+      "assets": 225,
+      "bytes": 27367175,
+      "tag": "gazettes-2016-08-en"
+    },
+    {
+      "assets": 255,
+      "bytes": 51651970,
+      "tag": "gazettes-2016-08-si"
+    },
+    {
+      "assets": 222,
+      "bytes": 32738761,
+      "tag": "gazettes-2016-08-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2016-08.tar.gz",
+    "bytes": 2782831,
+    "files": 702,
+    "release": "text-2016-08",
+    "sha256": "bf4372c18c59a653772c250fe6b5465532f50c57da291d9348de586a300d5e27",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2016-08/text-2016-08.tar.gz"
+  }
+}
