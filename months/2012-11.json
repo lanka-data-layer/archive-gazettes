@@ -1,0 +1,52 @@
+{
+  "documents": 141,
+  "files": {
+    "corrupt": 0,
+    "mirrored": 318,
+    "missing": 0,
+    "ok": 318,
+    "pending": 0
+  },
+  "first_issued": "2012-11-01",
+  "languages": {
+    "en": 106,
+    "si": 108,
+    "ta": 104
+  },
+  "last_issued": "2012-11-30",
+  "manifest": {
+    "asset": "manifest-2012-11.jsonl",
+    "bytes": 174671,
+    "release": "text-2012-11",
+    "sha256": "2591caad7eacc187925ebeb368a1f76b8534207dd636958e8d736a70da99ad0b",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2012-11/manifest-2012-11.jsonl"
+  },
+  "mirrored_at": "2026-12-04T12:37:23Z",
+  "month": "2012-11",
+  "pdf_bytes": 24116181,
+  "releases": [
+    {
+      "assets": 106,
+      "bytes": 5075339,
+      "tag": "gazettes-2012-11-en"
+    },
+    {
+      "assets": 108,
+      "bytes": 8763177,
+      "tag": "gazettes-2012-11-si"
+    },
+    {
+      "assets": 104,
+      "bytes": 10277665,
+      "tag": "gazettes-2012-11-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2012-11.tar.gz",
+    "bytes": 1012614,
+    "files": 318,
+    "release": "text-2012-11",
+    "sha256": "01fc3cc6ae3fc8d0a2e7869cc8bd8dbab22b70b238b192d7cbe7fbfcd63dec8f",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2012-11/text-2012-11.tar.gz"
+  }
+}
