@@ -1,0 +1,52 @@
+{
+  "documents": 140,
+  "files": {
+    "corrupt": 0,
+    "mirrored": 250,
+    "missing": 0,
+    "ok": 250,
+    "pending": 0
+  },
+  "first_issued": "2011-03-01",
+  "languages": {
+    "en": 82,
+    "si": 88,
+    "ta": 80
+  },
+  "last_issued": "2011-03-31",
+  "manifest": {
+    "asset": "manifest-2011-03.jsonl",
+    "bytes": 137373,
+    "release": "text-2011-03",
+    "sha256": "99c2b27d88643dcf6b3280e6318324ce93610d945a728502dbe856272f9e739f",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2011-03/manifest-2011-03.jsonl"
+  },
+  "mirrored_at": "2026-12-04T11:20:53Z",
+  "month": "2011-03",
+  "pdf_bytes": 26746239,
+  "releases": [
+    {
+      "assets": 82,
+      "bytes": 6757638,
+      "tag": "gazettes-2011-03-en"
+    },
+    {
+      "assets": 88,
+      "bytes": 10341702,
+      "tag": "gazettes-2011-03-si"
+    },
+    {
+      "assets": 80,
+      "bytes": 9646899,
+      "tag": "gazettes-2011-03-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2011-03.tar.gz",
+    "bytes": 1039077,
+    "files": 250,
+    "release": "text-2011-03",
+    "sha256": "5be54a72ce6d45b57791d91c71832671d772c67a42f1961a0befcc358e7b137e",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2011-03/text-2011-03.tar.gz"
+  }
+}
