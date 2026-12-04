@@ -1,0 +1,52 @@
+{
+  "documents": 338,
+  "files": {
+    "corrupt": 0,
+    "mirrored": 971,
+    "missing": 0,
+    "ok": 971,
+    "pending": 0
+  },
+  "first_issued": "2022-03-01",
+  "languages": {
+    "en": 330,
+    "si": 328,
+    "ta": 313
+  },
+  "last_issued": "2022-03-31",
+  "manifest": {
+    "asset": "manifest-2022-03.jsonl",
+    "bytes": 534116,
+    "release": "text-2022-03",
+    "sha256": "bf4e1378e513acc65aa1817d09f72714960e791d9ce6a3df0a54b611c7d82b0d",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2022-03/manifest-2022-03.jsonl"
+  },
+  "mirrored_at": "2026-12-04T10:32:16Z",
+  "month": "2022-03",
+  "pdf_bytes": 239708053,
+  "releases": [
+    {
+      "assets": 330,
+      "bytes": 84531462,
+      "tag": "gazettes-2022-03-en"
+    },
+    {
+      "assets": 328,
+      "bytes": 67550588,
+      "tag": "gazettes-2022-03-si"
+    },
+    {
+      "assets": 313,
+      "bytes": 87626003,
+      "tag": "gazettes-2022-03-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2022-03.tar.gz",
+    "bytes": 4313828,
+    "files": 971,
+    "release": "text-2022-03",
+    "sha256": "5eac117be1560a8ca15daf691b9b0419503a10418a10316f7033190f5e85bb0f",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2022-03/text-2022-03.tar.gz"
+  }
+}
