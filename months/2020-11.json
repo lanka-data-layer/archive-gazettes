@@ -1,0 +1,52 @@
+{
+  "documents": 114,
+  "files": {
+    "corrupt": 0,
+    "mirrored": 338,
+    "missing": 0,
+    "ok": 338,
+    "pending": 0
+  },
+  "first_issued": "2020-11-02",
+  "languages": {
+    "en": 113,
+    "si": 113,
+    "ta": 112
+  },
+  "last_issued": "2020-11-30",
+  "manifest": {
+    "asset": "manifest-2020-11.jsonl",
+    "bytes": 185814,
+    "release": "text-2020-11",
+    "sha256": "725b51207b814741a0031fa74f994d622fe41610d7fdfa8562369a51d0f8980c",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2020-11/manifest-2020-11.jsonl"
+  },
+  "mirrored_at": "2026-12-05T12:27:08Z",
+  "month": "2020-11",
+  "pdf_bytes": 96708630,
+  "releases": [
+    {
+      "assets": 113,
+      "bytes": 30675567,
+      "tag": "gazettes-2020-11-en"
+    },
+    {
+      "assets": 113,
+      "bytes": 34652557,
+      "tag": "gazettes-2020-11-si"
+    },
+    {
+      "assets": 112,
+      "bytes": 31380506,
+      "tag": "gazettes-2020-11-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2020-11.tar.gz",
+    "bytes": 2045599,
+    "files": 338,
+    "release": "text-2020-11",
+    "sha256": "184678b4e9fb5f8672056c403ed566221133a5aa582ba90883a300947dbe6cb0",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2020-11/text-2020-11.tar.gz"
+  }
+}
