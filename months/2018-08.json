@@ -1,0 +1,52 @@
+{
+  "documents": 223,
+  "files": {
+    "corrupt": 0,
+    "mirrored": 645,
+    "missing": 0,
+    "ok": 645,
+    "pending": 0
+  },
+  "first_issued": "2018-08-01",
+  "languages": {
+    "en": 215,
+    "si": 220,
+    "ta": 210
+  },
+  "last_issued": "2018-08-31",
+  "manifest": {
+    "asset": "manifest-2018-08.jsonl",
+    "bytes": 354569,
+    "release": "text-2018-08",
+    "sha256": "5705fd8de4ff9a80200e93e352fe980ad1d5472fa1a776c735855828680ab829",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2018-08/manifest-2018-08.jsonl"
+  },
+  "mirrored_at": "2026-12-05T05:45:59Z",
+  "month": "2018-08",
+  "pdf_bytes": 106039360,
+  "releases": [
+    {
+      "assets": 215,
+      "bytes": 25462677,
+      "tag": "gazettes-2018-08-en"
+    },
+    {
+      "assets": 220,
+      "bytes": 38456727,
+      "tag": "gazettes-2018-08-si"
+    },
+    {
+      "assets": 210,
+      "bytes": 42119956,
+      "tag": "gazettes-2018-08-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2018-08.tar.gz",
+    "bytes": 1972719,
+    "files": 645,
+    "release": "text-2018-08",
+    "sha256": "c9915965ccaa8b42693f8c5f729816dc420bf1f1cf99c57a0d144a13918b8b7c",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2018-08/text-2018-08.tar.gz"
+  }
+}
