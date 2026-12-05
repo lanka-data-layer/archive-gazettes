@@ -1,0 +1,52 @@
+{
+  "documents": 199,
+  "files": {
+    "corrupt": 0,
+    "mirrored": 550,
+    "missing": 0,
+    "ok": 550,
+    "pending": 0
+  },
+  "first_issued": "2017-09-01",
+  "languages": {
+    "en": 183,
+    "si": 191,
+    "ta": 176
+  },
+  "last_issued": "2017-09-30",
+  "manifest": {
+    "asset": "manifest-2017-09.jsonl",
+    "bytes": 302405,
+    "release": "text-2017-09",
+    "sha256": "b9de25fc4fb73ec4e74f22eaa1cfd56b78319c7750aeb0ab31fb625308912b3f",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2017-09/manifest-2017-09.jsonl"
+  },
+  "mirrored_at": "2026-12-05T02:31:33Z",
+  "month": "2017-09",
+  "pdf_bytes": 107424955,
+  "releases": [
+    {
+      "assets": 183,
+      "bytes": 26406622,
+      "tag": "gazettes-2017-09-en"
+    },
+    {
+      "assets": 191,
+      "bytes": 46733718,
+      "tag": "gazettes-2017-09-si"
+    },
+    {
+      "assets": 176,
+      "bytes": 34284615,
+      "tag": "gazettes-2017-09-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2017-09.tar.gz",
+    "bytes": 1885957,
+    "files": 550,
+    "release": "text-2017-09",
+    "sha256": "665d8b8da14833e094906e1c9912c324d9b40941e625d85aab417f0723cf4e8f",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2017-09/text-2017-09.tar.gz"
+  }
+}
