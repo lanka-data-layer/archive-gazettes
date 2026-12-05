@@ -1,0 +1,52 @@
+{
+  "documents": 257,
+  "files": {
+    "corrupt": 0,
+    "mirrored": 752,
+    "missing": 0,
+    "ok": 752,
+    "pending": 0
+  },
+  "first_issued": "2021-07-01",
+  "languages": {
+    "en": 254,
+    "si": 252,
+    "ta": 246
+  },
+  "last_issued": "2021-07-31",
+  "manifest": {
+    "asset": "manifest-2021-07.jsonl",
+    "bytes": 413322,
+    "release": "text-2021-07",
+    "sha256": "d1ddff56d7e993087baa84448151cea150da02fa144823f2f314a1a792180e9e",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2021-07/manifest-2021-07.jsonl"
+  },
+  "mirrored_at": "2026-12-05T14:35:20Z",
+  "month": "2021-07",
+  "pdf_bytes": 175430871,
+  "releases": [
+    {
+      "assets": 254,
+      "bytes": 64224628,
+      "tag": "gazettes-2021-07-en"
+    },
+    {
+      "assets": 252,
+      "bytes": 59320173,
+      "tag": "gazettes-2021-07-si"
+    },
+    {
+      "assets": 246,
+      "bytes": 51886070,
+      "tag": "gazettes-2021-07-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2021-07.tar.gz",
+    "bytes": 1789229,
+    "files": 752,
+    "release": "text-2021-07",
+    "sha256": "b1f8be280398fec1ec73716614e415fcd00acf98013c1ec85892392d4badf3aa",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2021-07/text-2021-07.tar.gz"
+  }
+}
