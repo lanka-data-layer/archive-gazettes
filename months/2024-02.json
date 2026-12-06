@@ -1,0 +1,52 @@
+{
+  "documents": 192,
+  "files": {
+    "corrupt": 0,
+    "mirrored": 556,
+    "missing": 0,
+    "ok": 556,
+    "pending": 0
+  },
+  "first_issued": "2024-02-01",
+  "languages": {
+    "en": 185,
+    "si": 190,
+    "ta": 181
+  },
+  "last_issued": "2024-02-29",
+  "manifest": {
+    "asset": "manifest-2024-02.jsonl",
+    "bytes": 305842,
+    "release": "text-2024-02",
+    "sha256": "7099f251ea1bfe3acc13b3ddfa202b5d3ce19f10b0dee8ab3e7f79169c79cddf",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2024-02/manifest-2024-02.jsonl"
+  },
+  "mirrored_at": "2026-12-06T00:13:20Z",
+  "month": "2024-02",
+  "pdf_bytes": 158351960,
+  "releases": [
+    {
+      "assets": 185,
+      "bytes": 41422978,
+      "tag": "gazettes-2024-02-en"
+    },
+    {
+      "assets": 190,
+      "bytes": 40259072,
+      "tag": "gazettes-2024-02-si"
+    },
+    {
+      "assets": 181,
+      "bytes": 76669910,
+      "tag": "gazettes-2024-02-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2024-02.tar.gz",
+    "bytes": 1740977,
+    "files": 556,
+    "release": "text-2024-02",
+    "sha256": "cb92fb62fa2abfd1fc0d76a9e86b50ef01b863213f58320e986fcc1145e598ae",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2024-02/text-2024-02.tar.gz"
+  }
+}
