@@ -1,0 +1,52 @@
+{
+  "documents": 227,
+  "files": {
+    "corrupt": 0,
+    "mirrored": 639,
+    "missing": 0,
+    "ok": 639,
+    "pending": 0
+  },
+  "first_issued": "2026-03-02",
+  "languages": {
+    "en": 216,
+    "si": 219,
+    "ta": 204
+  },
+  "last_issued": "2026-03-31",
+  "manifest": {
+    "asset": "manifest-2026-03.jsonl",
+    "bytes": 351779,
+    "release": "text-2026-03",
+    "sha256": "628a2da6d4cf27458d6733cc4d77ea710918d90532157598aa31de47af5f598a",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2026-03/manifest-2026-03.jsonl"
+  },
+  "mirrored_at": "2026-12-06T07:00:19Z",
+  "month": "2026-03",
+  "pdf_bytes": 343525713,
+  "releases": [
+    {
+      "assets": 216,
+      "bytes": 107177118,
+      "tag": "gazettes-2026-03-en"
+    },
+    {
+      "assets": 219,
+      "bytes": 108130738,
+      "tag": "gazettes-2026-03-si"
+    },
+    {
+      "assets": 204,
+      "bytes": 128217857,
+      "tag": "gazettes-2026-03-ta"
+    }
+  ],
+  "text": {
+    "asset": "text-2026-03.tar.gz",
+    "bytes": 3416704,
+    "files": 639,
+    "release": "text-2026-03",
+    "sha256": "60ab668b391c2d43afd72057ebf3cb07e69367cd3b2c89b1f17a55e5256b104f",
+    "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2026-03/text-2026-03.tar.gz"
+  }
+}
