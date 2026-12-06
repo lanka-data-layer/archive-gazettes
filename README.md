@@ -37,7 +37,7 @@ GitHub computes a SHA-256 `digest` for every release asset. `lanka docs mirror` 
 See [NOTICE.md](NOTICE.md). In short: the gazettes are official texts and not under copyright, and the metadata is CC BY 4.0.
 
 <!-- stats:start -->
-Last mirrored: 2026-12-06 05:11 UTC.
+Last mirrored: 2026-12-06 05:16 UTC.
 
 | Year | Documents | Files ok | On GitHub | Missing | Corrupt | Pending | Months published |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -56,9 +56,9 @@ Last mirrored: 2026-12-06 05:11 UTC.
 | 2022 | 3108 | 8894 | 2659 | 0 | 0 | 0 | 3 |
 | 2023 | 3011 | 8618 | 8618 | 0 | 0 | 0 | 12 |
 | 2024 | 2551 | 7289 | 7289 | 0 | 0 | 0 | 12 |
-| 2025 | 2973 | 8396 | 5038 | 0 | 2 | 0 | 7 |
+| 2025 | 2973 | 8396 | 5823 | 0 | 2 | 0 | 8 |
 | 2026 | 2777 | 7421 | 248 | 0 | 1 | 0 | 1 |
-| **Total** | **39576** | **108125** | **91285** | **0** | **3** | **0** | **168** |
+| **Total** | **39576** | **108125** | **92070** | **0** | **3** | **0** | **169** |
 
-Archive total: 39576 documents, 108125 archived files (26.0 GiB of PDFs), 91285 of them on GitHub.
+Archive total: 39576 documents, 108125 archived files (26.0 GiB of PDFs), 92070 of them on GitHub.
 <!-- stats:end -->
