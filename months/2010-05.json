@@ -2,7 +2,7 @@
   "documents": 154,
   "files": {
     "corrupt": 0,
-    "mirrored": 271,
+    "mirrored": 272,
     "missing": 0,
     "ok": 272,
     "pending": 0
@@ -16,12 +16,12 @@
   "last_issued": "2010-05-31",
   "manifest": {
     "asset": "manifest-2010-05.jsonl",
-    "bytes": 149215,
+    "bytes": 149394,
     "release": "text-2010-05",
-    "sha256": "22fd802156bf385da01e46c0bd2737c09ea7dafb97658fcf87310e7862b868b5",
+    "sha256": "6fab01c122a37d9d32ee3915faea63b452dd151a7ada0fc3fd332a9ac924fd27",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2010-05/manifest-2010-05.jsonl"
   },
-  "mirrored_at": "2026-12-04T11:08:10Z",
+  "mirrored_at": "2026-12-07T23:15:57Z",
   "month": "2010-05",
   "pdf_bytes": 22233524,
   "releases": [
@@ -31,8 +31,8 @@
       "tag": "gazettes-2010-05-en"
     },
     {
-      "assets": 94,
-      "bytes": 9125111,
+      "assets": 95,
+      "bytes": 9181061,
       "tag": "gazettes-2010-05-si"
     },
     {
