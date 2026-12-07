@@ -2,7 +2,7 @@
   "documents": 314,
   "files": {
     "corrupt": 0,
-    "mirrored": 669,
+    "mirrored": 904,
     "missing": 0,
     "ok": 904,
     "pending": 0
@@ -16,28 +16,28 @@
   "last_issued": "2022-11-30",
   "manifest": {
     "asset": "manifest-2022-11.jsonl",
-    "bytes": 455326,
+    "bytes": 497391,
     "release": "text-2022-11",
-    "sha256": "bbb5bd98a1552bf9a25739f0c10c7b94c60aab1a37e658a022f7aa1435ac325b",
+    "sha256": "3bc4708c2040a9c2c46c99b7751941e990d0df852bf3abbe2579e7d2d5297c64",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2022-11/manifest-2022-11.jsonl"
   },
-  "mirrored_at": "2026-12-05T20:09:55Z",
+  "mirrored_at": "2026-12-07T23:20:50Z",
   "month": "2022-11",
   "pdf_bytes": 272446205,
   "releases": [
     {
-      "assets": 223,
-      "bytes": 56695630,
+      "assets": 305,
+      "bytes": 77329972,
       "tag": "gazettes-2022-11-en"
     },
     {
-      "assets": 226,
-      "bytes": 54215119,
+      "assets": 305,
+      "bytes": 72062824,
       "tag": "gazettes-2022-11-si"
     },
     {
-      "assets": 220,
-      "bytes": 94820756,
+      "assets": 294,
+      "bytes": 123053409,
       "tag": "gazettes-2022-11-ta"
     }
   ],
