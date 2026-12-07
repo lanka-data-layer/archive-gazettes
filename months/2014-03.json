@@ -2,7 +2,7 @@
   "documents": 236,
   "files": {
     "corrupt": 0,
-    "mirrored": 639,
+    "mirrored": 662,
     "missing": 0,
     "ok": 662,
     "pending": 0
@@ -16,28 +16,28 @@
   "last_issued": "2014-03-31",
   "manifest": {
     "asset": "manifest-2014-03.jsonl",
-    "bytes": 359993,
+    "bytes": 364110,
     "release": "text-2014-03",
-    "sha256": "f4a3c5806784a2377b8c280bbdf1973df39f0b27af9fd0aa509a441da2409a90",
+    "sha256": "5fd5599471cf0cf3cad3fb1279def1aa5c282a9d567b41b7afb775ac87db8fbf",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2014-03/manifest-2014-03.jsonl"
   },
-  "mirrored_at": "2026-12-04T15:53:36Z",
+  "mirrored_at": "2026-12-07T23:16:28Z",
   "month": "2014-03",
   "pdf_bytes": 130123266,
   "releases": [
     {
-      "assets": 210,
-      "bytes": 34071456,
+      "assets": 218,
+      "bytes": 34498792,
       "tag": "gazettes-2014-03-en"
     },
     {
-      "assets": 220,
-      "bytes": 57225309,
+      "assets": 229,
+      "bytes": 57873290,
       "tag": "gazettes-2014-03-si"
     },
     {
-      "assets": 209,
-      "bytes": 37085856,
+      "assets": 215,
+      "bytes": 37751184,
       "tag": "gazettes-2014-03-ta"
     }
   ],
