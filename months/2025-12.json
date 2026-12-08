@@ -2,7 +2,7 @@
   "documents": 233,
   "files": {
     "corrupt": 0,
-    "mirrored": 639,
+    "mirrored": 641,
     "missing": 0,
     "ok": 641,
     "pending": 0
@@ -16,23 +16,23 @@
   "last_issued": "2025-12-31",
   "manifest": {
     "asset": "manifest-2025-12.jsonl",
-    "bytes": 352543,
+    "bytes": 352901,
     "release": "text-2025-12",
-    "sha256": "dd57daae985355b5523a4bc199d529caeab91109a4345b64d04ac4f775b20836",
+    "sha256": "e2bd1dfcb39d42245a9e0454cab8ed7c8b505ff87d588fe5047763da424514e0",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2025-12/manifest-2025-12.jsonl"
   },
-  "mirrored_at": "2026-12-08T20:16:46Z",
+  "mirrored_at": "2026-12-08T20:49:36Z",
   "month": "2025-12",
   "pdf_bytes": 845669592,
   "releases": [
     {
-      "assets": 219,
-      "bytes": 74566256,
+      "assets": 220,
+      "bytes": 447621150,
       "tag": "gazettes-2025-12-en"
     },
     {
-      "assets": 218,
-      "bytes": 77122143,
+      "assets": 219,
+      "bytes": 302359284,
       "tag": "gazettes-2025-12-si"
     },
     {
