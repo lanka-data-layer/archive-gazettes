@@ -1,38 +1,38 @@
 {
-  "documents": 214,
+  "documents": 218,
   "files": {
     "corrupt": 0,
-    "mirrored": 551,
+    "mirrored": 559,
     "missing": 0,
-    "ok": 551,
+    "ok": 559,
     "pending": 0
   },
   "first_issued": "2026-10-01",
   "languages": {
-    "en": 204,
-    "si": 201,
+    "en": 208,
+    "si": 205,
     "ta": 146
   },
   "last_issued": "2026-10-31",
   "manifest": {
     "asset": "manifest-2026-10.jsonl",
-    "bytes": 312567,
+    "bytes": 317045,
     "release": "text-2026-10",
-    "sha256": "4e997823c5ae2394f4ab6c2cad089a6739a97239087c2383aa4db343e3974571",
+    "sha256": "33322ad9a17dffc54a111ef776a9e41fa7829d3fc3afeca4c2ef4ca91407b1d1",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2026-10/manifest-2026-10.jsonl"
   },
-  "mirrored_at": "2026-12-11T01:31:23Z",
+  "mirrored_at": "2026-12-12T01:34:19Z",
   "month": "2026-10",
-  "pdf_bytes": 196281183,
+  "pdf_bytes": 201055791,
   "releases": [
     {
-      "assets": 204,
-      "bytes": 78925655,
+      "assets": 208,
+      "bytes": 81264097,
       "tag": "gazettes-2026-10-en"
     },
     {
-      "assets": 201,
-      "bytes": 65639845,
+      "assets": 205,
+      "bytes": 68076011,
       "tag": "gazettes-2026-10-si"
     },
     {
@@ -43,10 +43,10 @@
   ],
   "text": {
     "asset": "text-2026-10.tar.gz",
-    "bytes": 1235496,
-    "files": 551,
+    "bytes": 1249270,
+    "files": 559,
     "release": "text-2026-10",
-    "sha256": "0a4d247cdd91668413f49aef59e4d0cfa54ec25a2a1e94f588f92bb20a8e46ed",
+    "sha256": "b420b0837a06b8d1e0183846cbcb49ad3f48cc2c189b86ee74376e330c2d82ed",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2026-10/text-2026-10.tar.gz"
   }
 }
