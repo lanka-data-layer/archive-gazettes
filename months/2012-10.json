@@ -16,12 +16,12 @@
   "last_issued": "2012-10-31",
   "manifest": {
     "asset": "manifest-2012-10.jsonl",
-    "bytes": 168123,
+    "bytes": 160187,
     "release": "text-2012-10",
-    "sha256": "ed22bec325af6c42b0759189c837907afadfa0f7df8bb0fbfea2cae51ce7112c",
+    "sha256": "64fd5a4402706c117bb704fac6f14de75330cb7bc1a4c4f7b5c3a8baeca602a1",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2012-10/manifest-2012-10.jsonl"
   },
-  "mirrored_at": "2026-12-04T12:35:13Z",
+  "mirrored_at": "2026-12-31T17:56:13Z",
   "month": "2012-10",
   "pdf_bytes": 31735179,
   "releases": [
@@ -43,10 +43,10 @@
   ],
   "text": {
     "asset": "text-2012-10.tar.gz",
-    "bytes": 1108643,
-    "files": 306,
+    "bytes": 382421,
+    "files": 178,
     "release": "text-2012-10",
-    "sha256": "0a898443c5d2287e838b34aabae3c381a10837bc31c9830a9335925ed6377861",
+    "sha256": "e87ee5c6625bc410f810938bf663ffe90da240400a31185d82ec2002e25991ce",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2012-10/text-2012-10.tar.gz"
   }
 }
