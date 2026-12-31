@@ -16,12 +16,12 @@
   "last_issued": "2021-03-31",
   "manifest": {
     "asset": "manifest-2021-03.jsonl",
-    "bytes": 494883,
+    "bytes": 455637,
     "release": "text-2021-03",
-    "sha256": "84be0e0b30589c57d664f92f68f82bc9a58d614d8ea58152d266423abd2e1d2a",
+    "sha256": "479ca66052cc36a07989bb0ed8cb37c7e97475e72dc691e71add414057512beb",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2021-03/manifest-2021-03.jsonl"
   },
-  "mirrored_at": "2026-12-05T13:33:43Z",
+  "mirrored_at": "2026-12-31T18:01:03Z",
   "month": "2021-03",
   "pdf_bytes": 258752741,
   "releases": [
@@ -43,10 +43,10 @@
   ],
   "text": {
     "asset": "text-2021-03.tar.gz",
-    "bytes": 3040922,
-    "files": 900,
+    "bytes": 1130527,
+    "files": 267,
     "release": "text-2021-03",
-    "sha256": "ea32c9da9db0b9b56f5dccf4ca7a8a951be7807bcb5df0445928decf72e61f01",
+    "sha256": "271761384fac49e0d6591268ced872044a2b2bdcb1a60629519a9ae10f3790a4",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2021-03/text-2021-03.tar.gz"
   }
 }
