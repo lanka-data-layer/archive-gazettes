@@ -16,12 +16,12 @@
   "last_issued": "2010-03-31",
   "manifest": {
     "asset": "manifest-2010-03.jsonl",
-    "bytes": 155983,
+    "bytes": 148357,
     "release": "text-2010-03",
-    "sha256": "55efab5ba0b07e63a6b22ffa41973e1695503b072648303a82d0ca8d9aa2ea45",
+    "sha256": "5da9aad4699895c7b44547c938f798f2a643cdd54406cdbf50bc2c1bdf87c24a",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2010-03/manifest-2010-03.jsonl"
   },
-  "mirrored_at": "2026-12-04T11:05:00Z",
+  "mirrored_at": "2026-12-31T17:55:20Z",
   "month": "2010-03",
   "pdf_bytes": 25525109,
   "releases": [
@@ -43,10 +43,10 @@
   ],
   "text": {
     "asset": "text-2010-03.tar.gz",
-    "bytes": 1235716,
-    "files": 284,
+    "bytes": 984232,
+    "files": 161,
     "release": "text-2010-03",
-    "sha256": "204a69b277f6420fcda48ecc975b0224afed0501e2784be0ab5ebc00a8030741",
+    "sha256": "1c245dcfbe9291fd5bcc1ea3b0a6aa4e07b0b0989cb3a3ab72b689b8d9ee4317",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2010-03/text-2010-03.tar.gz"
   }
 }
