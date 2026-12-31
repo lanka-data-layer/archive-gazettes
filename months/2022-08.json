@@ -16,37 +16,37 @@
   "last_issued": "2022-08-31",
   "manifest": {
     "asset": "manifest-2022-08.jsonl",
-    "bytes": 404212,
+    "bytes": 379991,
     "release": "text-2022-08",
-    "sha256": "e411a55101c6b437a221af7bce59365ee552e1d5642ef05edb3bc33842f79f2b",
+    "sha256": "77ae46a365daa125f6eaf74c17444cf0fc954511290b4bfc96a762a9a7070d30",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2022-08/manifest-2022-08.jsonl"
   },
-  "mirrored_at": "2026-12-07T23:19:49Z",
+  "mirrored_at": "2026-12-31T18:01:55Z",
   "month": "2022-08",
   "pdf_bytes": 164535009,
   "releases": [
     {
-      "assets": 247,
-      "bytes": 52849438,
+      "assets": 246,
+      "bytes": 52496331,
       "tag": "gazettes-2022-08-en"
     },
     {
-      "assets": 254,
-      "bytes": 46297898,
+      "assets": 253,
+      "bytes": 44112319,
       "tag": "gazettes-2022-08-si"
     },
     {
-      "assets": 234,
-      "bytes": 65387673,
+      "assets": 233,
+      "bytes": 65047751,
       "tag": "gazettes-2022-08-ta"
     }
   ],
   "text": {
     "asset": "text-2022-08.tar.gz",
-    "bytes": 2280034,
-    "files": 735,
+    "bytes": 1003682,
+    "files": 353,
     "release": "text-2022-08",
-    "sha256": "a5e8ed151d65a35cbc38b1fc408e240940c94519d6dd9f6f0678256c191c2042",
+    "sha256": "6d7a4ab4e387e07b87c54c2a1c1d251e7a5905a56b7b28518a5f6fc0cab0f5f4",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2022-08/text-2022-08.tar.gz"
   }
 }
