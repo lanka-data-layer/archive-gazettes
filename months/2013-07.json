@@ -16,12 +16,12 @@
   "last_issued": "2013-07-31",
   "manifest": {
     "asset": "manifest-2013-07.jsonl",
-    "bytes": 255035,
+    "bytes": 237985,
     "release": "text-2013-07",
-    "sha256": "1faad1d6cec120b7c1efbc07423b77505f7c0ce1ba060dd52afe4da3817c5528",
+    "sha256": "38e6da0670748b3ae6f623c2e9b3e734d0d0bdb201a3edb15319003dab37e3a3",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2013-07/manifest-2013-07.jsonl"
   },
-  "mirrored_at": "2026-12-04T14:33:21Z",
+  "mirrored_at": "2026-12-31T17:56:39Z",
   "month": "2013-07",
   "pdf_bytes": 64810144,
   "releases": [
@@ -43,10 +43,10 @@
   ],
   "text": {
     "asset": "text-2013-07.tar.gz",
-    "bytes": 2183799,
-    "files": 464,
+    "bytes": 920092,
+    "files": 189,
     "release": "text-2013-07",
-    "sha256": "df004d6375edff2773d8a1c0a75a490ae81a1008cfdcb4e6305d8b8bc002297c",
+    "sha256": "b85421666daa9bd737f141ff28e47ad40b5a6d69d5c96fb0099938ebaf20ea13",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2013-07/text-2013-07.tar.gz"
   }
 }
