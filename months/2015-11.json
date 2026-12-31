@@ -16,23 +16,23 @@
   "last_issued": "2015-11-30",
   "manifest": {
     "asset": "manifest-2015-11.jsonl",
-    "bytes": 197353,
+    "bytes": 183913,
     "release": "text-2015-11",
-    "sha256": "baac6918725cc6c63e3c88c435085be612a7c01651f5c0c394e9ab8da0623fb5",
+    "sha256": "20cfd1411f76dbbc12be71162f194f1239105be475d23a6cabd6c17f4b60c6ba",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2015-11/manifest-2015-11.jsonl"
   },
-  "mirrored_at": "2026-12-04T20:55:27Z",
+  "mirrored_at": "2026-12-31T17:57:57Z",
   "month": "2015-11",
   "pdf_bytes": 118554090,
   "releases": [
     {
-      "assets": 119,
-      "bytes": 35418557,
+      "assets": 118,
+      "bytes": 35317265,
       "tag": "gazettes-2015-11-en"
     },
     {
-      "assets": 123,
-      "bytes": 49168338,
+      "assets": 122,
+      "bytes": 49072395,
       "tag": "gazettes-2015-11-si"
     },
     {
@@ -43,10 +43,10 @@
   ],
   "text": {
     "asset": "text-2015-11.tar.gz",
-    "bytes": 2452321,
-    "files": 359,
+    "bytes": 1724926,
+    "files": 148,
     "release": "text-2015-11",
-    "sha256": "a2eff2e7b85145368a7990d87e8b06236d00dc7810d55a14eb16d3c4f4420f98",
+    "sha256": "855a093f6290ac21bd20e44443792732a44df46797dea15d1f18a5d3ff0e45da",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2015-11/text-2015-11.tar.gz"
   }
 }
