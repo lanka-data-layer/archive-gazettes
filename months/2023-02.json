@@ -16,12 +16,12 @@
   "last_issued": "2023-02-28",
   "manifest": {
     "asset": "manifest-2023-02.jsonl",
-    "bytes": 443935,
+    "bytes": 411261,
     "release": "text-2023-02",
-    "sha256": "dd4ef5a342263d2a2edaecc4241c5cebb05447141ade71f6b32123bcdb5de1ce",
+    "sha256": "93da011c9da0a1d0f059037ec619c149a9b8cfcda8d0bd5b1ed77e9e2638f4ea",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2023-02/manifest-2023-02.jsonl"
   },
-  "mirrored_at": "2026-12-05T20:59:19Z",
+  "mirrored_at": "2026-12-31T18:02:15Z",
   "month": "2023-02",
   "pdf_bytes": 196611235,
   "releases": [
@@ -43,10 +43,10 @@
   ],
   "text": {
     "asset": "text-2023-02.tar.gz",
-    "bytes": 2399543,
-    "files": 807,
+    "bytes": 746726,
+    "files": 280,
     "release": "text-2023-02",
-    "sha256": "97bd4107dd9e1877d3f9948ff9e1cab67d0e3fc5c316989c3c04a787c749a827",
+    "sha256": "325c5870d162471a14e7edab40eba6befb7b3991dd5d9518ad25deab147fed20",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2023-02/text-2023-02.tar.gz"
   }
 }
