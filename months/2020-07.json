@@ -16,12 +16,12 @@
   "last_issued": "2020-07-31",
   "manifest": {
     "asset": "manifest-2020-07.jsonl",
-    "bytes": 366668,
+    "bytes": 338768,
     "release": "text-2020-07",
-    "sha256": "377d2cacea22845edd9b98c1240030755730c65fb0d8d432b9feb612fc1ac56f",
+    "sha256": "067fb7cac71b1e37843c4230baa6d7ed31569904f8d8c5c3d425375537379a45",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2020-07/manifest-2020-07.jsonl"
   },
-  "mirrored_at": "2026-12-07T23:17:43Z",
+  "mirrored_at": "2026-12-31T18:00:38Z",
   "month": "2020-07",
   "pdf_bytes": 160590781,
   "releases": [
@@ -43,10 +43,10 @@
   ],
   "text": {
     "asset": "text-2020-07.tar.gz",
-    "bytes": 2848000,
-    "files": 667,
+    "bytes": 1355549,
+    "files": 217,
     "release": "text-2020-07",
-    "sha256": "a654a2f8490ec0a255960962b4266e6800f84b8aa29b48a21e6dd3e6ca75dc83",
+    "sha256": "f7e6f1ed6a9f1b0a730af9396d54d2a7362abe928f06be90af7207079d05824d",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2020-07/text-2020-07.tar.gz"
   }
 }
