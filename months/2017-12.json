@@ -16,12 +16,12 @@
   "last_issued": "2017-12-31",
   "manifest": {
     "asset": "manifest-2017-12.jsonl",
-    "bytes": 298441,
+    "bytes": 278105,
     "release": "text-2017-12",
-    "sha256": "d3990c4d69af2fbf0bf3bc48cc4864e9e2b55db8d973a3ccf831e633dc013835",
+    "sha256": "4c8c1a06e1d8f04aa1f3bdf984adbc427224b91e0b5869a2422d362b99f5fcc0",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2017-12/manifest-2017-12.jsonl"
   },
-  "mirrored_at": "2026-12-05T03:39:08Z",
+  "mirrored_at": "2026-12-31T17:59:08Z",
   "month": "2017-12",
   "pdf_bytes": 149087435,
   "releases": [
@@ -43,10 +43,10 @@
   ],
   "text": {
     "asset": "text-2017-12.tar.gz",
-    "bytes": 2877022,
-    "files": 540,
+    "bytes": 1536383,
+    "files": 212,
     "release": "text-2017-12",
-    "sha256": "c8e012b0daf6b6851d0a9a7725319a20daee961a306edb8333f2a36a3516bd44",
+    "sha256": "6072a5e9999e515d90d763980aaaf34d1a6415643611d7c55ef91250ec245799",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2017-12/text-2017-12.tar.gz"
   }
 }
