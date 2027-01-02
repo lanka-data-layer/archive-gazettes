@@ -2,28 +2,28 @@
   "documents": 356,
   "files": {
     "corrupt": 0,
-    "mirrored": 973,
+    "mirrored": 975,
     "missing": 0,
-    "ok": 973,
+    "ok": 975,
     "pending": 0
   },
   "first_issued": "2026-08-03",
   "languages": {
     "en": 333,
     "si": 334,
-    "ta": 306
+    "ta": 308
   },
   "last_issued": "2026-08-31",
   "manifest": {
     "asset": "manifest-2026-08.jsonl",
-    "bytes": 505148,
+    "bytes": 506174,
     "release": "text-2026-08",
-    "sha256": "c4d702db02be7cc20520bb7c3af1f53571456f8f94367f3462bf176a838925d4",
+    "sha256": "403262778641b9c81d85eead9a031898564605e2f5bc98acd498cbbcb2d92304",
     "url": "https://github.com/lanka-data-layer/archive-gazettes/releases/download/text-2026-08/manifest-2026-08.jsonl"
   },
-  "mirrored_at": "2026-12-31T18:04:17Z",
+  "mirrored_at": "2027-01-02T01:31:41Z",
   "month": "2026-08",
-  "pdf_bytes": 1071515601,
+  "pdf_bytes": 1072852739,
   "releases": [
     {
       "assets": 331,
@@ -36,8 +36,8 @@
       "tag": "gazettes-2026-08-si"
     },
     {
-      "assets": 304,
-      "bytes": 249586208,
+      "assets": 306,
+      "bytes": 250923346,
       "tag": "gazettes-2026-08-ta"
     }
   ],
